@@ -20,7 +20,8 @@ const Home = () => {
 
         {/* Right Section (Content) */}
         <div className="hero-right">
-          <div className="pill">Full-Stack Web Developer</div>
+          <div className="pill">Full Stack Web Developer</div>
+          <div className="pill"> Python Full Stack Web Developer</div>
           <h1>Bikkina Bhuvan Saketh</h1>
           <p>
             Passionate full-stack developer trained in building responsive,
