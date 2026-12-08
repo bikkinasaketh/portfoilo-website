@@ -22,7 +22,7 @@ const educationData = [
     id: "ug",
     title: "Under Graduate (Degree)",
     course: "B.Sc ",
-    institution: "Aditya Degree College ,Rajahmundry",
+    institution: "Aditya Degree College",
     board: "University",
     location: "Rajahmundry, Andhra Pradesh",
     year: "2021 – 2024",
