@@ -13,7 +13,7 @@ const Home = () => {
         <div className="hero-left">
           <img
             src={heroImg}
-            alt="Golukonda Venu Priyanka"
+            alt="Bikkina Bhuvan Saketh"
             className="hero-img"
           />
         </div>
@@ -54,7 +54,7 @@ const Home = () => {
               <FaGithub className="social-icon" />
             </a>
             <a
-              href="mailto:priyankanaidu470@gmail.com"  // <-- replace with your Gmail
+              href="mailto:sakethbikkina663@gmail.com"  // <-- replace with your Gmail
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Gmail"
