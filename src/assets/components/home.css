@@ -83,17 +83,24 @@
   text-align: left;
 }
 
+/* Pill Group Spacing */
+.pill-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
 .hero-right .pill {
   display: inline-block;
   padding: 8px 18px;
   font-size: 0.9rem;
   font-weight: 600;
   background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 50px;
   backdrop-filter: blur(10px);
-  margin-bottom: 18px;
   letter-spacing: 0.5px;
-  gap:2px;
 }
 
 .hero-right h1 {
@@ -125,9 +132,6 @@
   transition: all 0.3s ease;
   border: none;
   cursor: pointer;
-}
-
-.btn {
   background: linear-gradient(135deg, #00c6ff, #0072ff);
   color: #fff;
 }
@@ -183,7 +187,9 @@
     text-align: center;
   }
 
-  .hero-actions {
+  .pill-group,
+  .hero-actions,
+  .social-links {
     justify-content: center;
   }
 }
