@@ -23,12 +23,12 @@ const Home = () => {
           <div className="pill">Full Stack Web Developer</div>
           <div className="pill"> Python Full Stack Web Developer</div>
           <h1>Bikkina Bhuvan Saketh</h1>
-          <p>
-            Passionate full-stack developer trained in building responsive,
-            dynamic, and efficient web applications. Skilled in MERN stack
-            technologies (MongoDB, Express, React, Node.js) with a focus on
-            clean code and modern web practices.
-          </p>
+        <p>
+  Full-stack developer specializing in the MERN stack (MongoDB, Express.js,
+  React, Node.js) and Python web development. Certified in JavaScript (Pearson)
+  and Database Foundations (Oracle), with a strong focus on clean code and
+  responsive, modern web applications.
+</p>
 
           {/* Buttons */}
           <div className="hero-actions">
