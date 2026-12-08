@@ -38,7 +38,7 @@ const Home = () => {
           {/* Social Links */}
           <div className="social-links">
             <a
-              href="https://www.linkedin.com/in/bhuvan-saketh-bikkina-12638231a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app "
+              href="https://www.linkedin.com/in/bhuvan-saketh-bikkina-12638231a"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
