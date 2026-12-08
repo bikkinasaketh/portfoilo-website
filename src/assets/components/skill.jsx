@@ -1,11 +1,11 @@
 import React from "react";
 import "./skill.css";
 import { FaPython, FaJava, FaJs, FaReact, FaNodeJs, FaCss3Alt, FaDatabase } from "react-icons/fa"; 
-import { SiC } from "react-icons/si"; // For C language
+import { SiC, SiExpress } from "react-icons/si";
 
 const skills = [
   { name: "Python(basics)", icon: <FaPython /> },
-  { name: "Java", icon: <FaJava /> },
+  { name: "Express.js", icon: <SiExpress /> },
   { name: "C (Basics)", icon: <SiC /> },
   { name: "JavaScript", icon: <FaJs /> },
   { name: "React", icon: <FaReact /> },
