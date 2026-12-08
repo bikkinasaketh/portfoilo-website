@@ -54,7 +54,7 @@ const Home = () => {
               <FaGithub className="social-icon" />
             </a>
             <a
-              href="mailto:sakethbikkina663@gmail.com"  // <-- replace with your Gmail
+              href="sakethbikkina663@gmail.com"  // <-- replace with your Gmail
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Gmail"
