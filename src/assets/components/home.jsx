@@ -1,9 +1,9 @@
 import React from "react";
 import "./home.css";
-import heroImg from "../images/host.jpg"; // ✅ correct (one level up)
+import heroImg from "../images/host.jpg";
 
-import { FaGithub, FaLinkedin } from "react-icons/fa"; 
-import { SiGmail } from "react-icons/si"; // <-- Gmail icon
+import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { SiGmail } from "react-icons/si";
 
 const Home = () => {
   return (
@@ -20,15 +20,19 @@ const Home = () => {
 
         {/* Right Section (Content) */}
         <div className="hero-right">
-          <div className="pill">Full Stack Web Developer</div>
-          <div className="pill"> Python Full Stack Web Developer</div>
+          <div className="pill-group">
+            <span className="pill">Full Stack Web Developer</span>
+            <span className="pill">Python Full Stack Web Developer</span>
+          </div>
+
           <h1>Bikkina Bhuvan Saketh</h1>
-        <p>
-  Full-stack developer specializing in the MERN stack (MongoDB, Express.js,
-  React, Node.js) and Python web development. Certified in JavaScript (Pearson)
-  and Database Foundations (Oracle), with a strong focus on clean code and
-  responsive, modern web applications.
-</p>
+
+          <p>
+            Full-stack developer specializing in the MERN stack (MongoDB,
+            Express.js, React, Node.js) and Python web development. Certified in
+            JavaScript (Pearson) and Database Foundations (Oracle), with a
+            strong focus on clean code and responsive, modern web applications.
+          </p>
 
           {/* Buttons */}
           <div className="hero-actions">
@@ -39,7 +43,7 @@ const Home = () => {
           {/* Social Links */}
           <div className="social-links">
             <a
-              href="https://www.linkedin.com/in/bhuvan-saketh-bikkina-12638231a"
+              href="https://linkedin.com"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
@@ -47,7 +51,7 @@ const Home = () => {
               <FaLinkedin className="social-icon" />
             </a>
             <a
-              href="https://github.com/bikkinasaketh"
+              href="https://github.com"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
@@ -55,9 +59,7 @@ const Home = () => {
               <FaGithub className="social-icon" />
             </a>
             <a
-              href="sakethbikkina663@gmail.com"  // <-- replace with your Gmail
-              target="_blank"
-              rel="noopener noreferrer"
+              href="mailto:sakethbikkina663@gmail.com"
               aria-label="Gmail"
             >
               <SiGmail className="social-icon" />
